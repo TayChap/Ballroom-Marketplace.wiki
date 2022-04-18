@@ -1,1 +1,1 @@
-Welcome to the Ballroom-Marketplace wiki!
+Welcome to the Ballroom Marketplace wiki!
